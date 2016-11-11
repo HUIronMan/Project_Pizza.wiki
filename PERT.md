@@ -1,0 +1,1 @@
+![Gliffy PERT chart](https://www.gliffy.com/go/share/image/sp2rgmj4extjx4lgd6ni.png?utm_medium=live-embed&utm_source=slack)
