@@ -1,0 +1,1 @@
+![Gantt Diagramm](https://www.gliffy.com/go/share/image/sp2rgmj4extjx4lgd6ni.png)
