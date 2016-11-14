@@ -1,5 +1,7 @@
 ##CRUD - Create, Read, Update, Delete
 
+[CRUD in Python and MySQL](https://gist.github.com/alessandrocucci/0b939086dd5acebfb185)
+
 #User Permission of Roles
 There are five roles in user each with individual permission for certain actions.
 
