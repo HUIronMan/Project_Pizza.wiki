@@ -1,4 +1,4 @@
-![Iron Pizza](https://raw.githubusercontent.com/HUIronMan/Project_Pizza/4db1ca9f584e2b40f896cdae916f99083df8121b/LOGOs/Logo_160px.png)
+![Iron Pizza](https://raw.githubusercontent.com/HUIronMan/Project_Pizza/63a2323d82b622904971fe7cae1a3d1ff34739bb/LOGOs/Logo_160.png)
 
 # Table of Content
 
